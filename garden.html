@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Native Garden</title>
+    <!-- Main stylesheet and page-specific styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/garden.css">
+    <link rel="stylesheet" href="css/gallery.css">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">SPHS Environmental Club</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="garden.html" class="active">The Garden</a></li>
+                    <li><a href="challenges.html">Challenges</a></li>
+                    <li><a href="get-involved.html">Get Involved</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero / Intro section for the garden page -->
+    <section class="home garden-home">
+        <div class="home-content">
+            <h1>Our Native Garden</h1>
+            <p>Explore the diverse native plants that support local wildlife and restore our ecosystem</p>
+        </div>
+    </section>
+
+    <!-- Garden overview with text and image -->
+    <section class="garden-overview">
+        <div class="container">
+            <h2>About Our Garden</h2>
+            <div class="overview-content">
+                <div class="overview-text">
+                    <p>Overview of our native garden</p>
+                    <p>Our mission is to demonstrate the beauty and ecological value of native landscaping while educating our community about sustainable gardening practices.</p>
+                    <!-- Link to the map section on this page -->
+                    <a href="#garden-map" class="btn">Explore Garden Map</a>
+                </div>
+                <div class="overview-image">
+                    <img src="images/garden/garden-overview.jpg" alt="Overview of our native garden">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SPHS Naturalist with filter buttons and dynamically populated grid -->
+    <section class="plant-preview">
+        <div class="container">
+            <h2>SPHS Naturalist</h2>
+            <p class="plant-preview-copy">Browse the plants growing in our garden by category.</p>
+            <div class="filter-options">
+                <!-- Buttons use data-filter attributes for JS filtering logic -->
+                <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All Plants</button>
+                <button class="filter-btn" type="button" data-filter="flower" aria-pressed="false">Flowers</button>
+                <button class="filter-btn" type="button" data-filter="shrub" aria-pressed="false">Shrubs</button>
+                <button class="filter-btn" type="button" data-filter="herb" aria-pressed="false">Herbs</button>
+                <button class="filter-btn" type="button" data-filter="cactus" aria-pressed="false">Cacti</button>
+                <button class="filter-btn" type="button" data-filter="weed" aria-pressed="false">Volunteer Plants</button>
+            </div>
+            <p class="filter-status" id="filter-status" aria-live="polite"></p>
+            <!-- Plant cards are injected here by js/plant-filter.js -->
+            <div class="plant-grid" id="plant-grid">
+            </div>
+            <div class="view-all">
+                <span class="btn-disabled" aria-disabled="true">Full Plant Database Coming Soon</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Garden map with markers for notable plants -->
+    <section class="garden-map" id="garden-map">
+        <div class="container">
+            <h2>Garden Map</h2>
+            <div class="map-container">
+                <!-- Base map image -->
+                <img src="assets/map-overview.png" alt="Garden map overview" class="map-image">
+                <!-- Markers positioned with inline styles (top / left percentages).
+                     data-plant can be used by JS to link to plant info or highlight -->
+                <div class="map-marker" style="top: 40%; left: 40%;" data-plant="foothill-penstemon">
+                    <div class="marker-dot"></div>
+                    <div class="marker-info">Foothill Penstemon</div>
+                </div>
+                <div class="map-marker" style="top: 50%; left: 55%;" data-plant="white-sage">
+                    <div class="marker-dot"></div>
+                    <div class="marker-info">White Sage</div>
+                </div>
+                <div class="map-marker" style="top: 30%; left: 63%;" data-plant="toyon">
+                    <div class="marker-dot"></div>
+                    <div class="marker-info">Toyon</div>
+                </div>
+                <div class="map-marker" style="top: 25%; left: 48%;" data-plant="opuntia">
+                    <div class="marker-dot"></div>
+                    <div class="marker-info">Opuntia</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seasonal gardening guide with tabbed content -->
+    <section class="seasonal-guide">
+        <div class="container">
+            <h2>Seasonal Guide</h2>
+            <div class="season-tabs">
+                <!-- Buttons toggle visible season content via JS (class "active") -->
+                <button class="season-btn active" data-season="spring">Spring</button>
+                <button class="season-btn" data-season="summer">Summer</button>
+                <button class="season-btn" data-season="fall">Fall</button>
+                <button class="season-btn" data-season="winter">Winter</button>
+            </div>
+            <!-- Each section contains Tips for the season -->
+            <div class="season-content active" id="spring-content">
+                <h3>Spring Gardening Tips</h3>
+                <ul>
+                    <li>Clear winter debris and cut back dead stems</li>
+                    <li>Divide and transplant perennials as new growth emerges</li>
+                    <li>Direct sow native annual seeds after last frost</li>
+                    <li>Watch for early pollinators and nesting birds</li>
+                </ul>
+            </div>
+            <div class="season-content" id="summer-content">
+                <h3>Summer Gardening Tips</h3>
+                <ul>
+                    <li>Water newly planted natives during dry spells</li>
+                    <li>Monitor for pests and diseases</li>
+                    <li>Deadhead flowers to encourage more blooms</li>
+                    <li>Observe and document wildlife visitors</li>
+                </ul>
+            </div>
+            <div class="season-content" id="fall-content">
+                <h3>Fall Gardening Tips</h3>
+                <ul>
+                    <li>Collect seeds from native plants for propagation</li>
+                    <li>Plant trees, shrubs, and perennials</li>
+                    <li>Leave seed heads and plant stems for winter interest and wildlife food</li>
+                    <li>Add mulch to protect plant roots over winter</li>
+                </ul>
+            </div>
+            <div class="season-content" id="winter-content">
+                <h3>Winter Gardening Tips</h3>
+                <ul>
+                    <li>Plan next year's garden additions and changes</li>
+                    <li>Prune dormant trees and shrubs</li>
+                    <li>Maintain paths and garden structures</li>
+                    <li>Watch for winter birds and other wildlife</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image gallery grid; images open in a modal controlled by js/gallery.js -->
+    <!-- <section class="garden-gallery">
+        <div class="container">
+            <h2>Garden Gallery</h2>
+            <div class="gallery-container">
+                <div class="gallery-item">
+                    <img src="images/garden/garden-view-1.jpg" alt="Garden view 1" data-index="0">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/garden/garden-view-2.jpg" alt="Garden view 2" data-index="1">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/garden/garden-view-3.jpg" alt="Garden view 3" data-index="2">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/garden/garden-view-4.jpg" alt="Garden view 4" data-index="3">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/garden/garden-view-5.jpg" alt="Garden view 5" data-index="4">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/garden/garden-view-6.jpg" alt="Garden view 6" data-index="5">
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Modal for viewing gallery images at larger size -->
+    <div class="modal" id="image-modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modal-image">
+        <div class="caption-container">
+            <p id="modal-caption"></p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p> SPHS Environmental Club</p>
+        </div>
+    </footer>
+
+    <!-- Page scripts: main site behavior, garden-specific, plant filtering, and gallery -->
+    <script src="js/main.js"></script>
+    <script src="js/plants-data.js"></script>
+    <script src="js/garden.js"></script>
+    <script src="js/plant-filter.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</html>

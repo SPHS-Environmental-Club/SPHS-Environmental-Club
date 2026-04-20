@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Profile</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/plant-profile.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">SPHS Environmental Club</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="garden.html" class="active">The Garden</a></li>
+                    <li><a href="challenges.html">Challenges</a></li>
+                    <li><a href="get-involved.html">Get Involved</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="plant-hero">
+            <div class="container plant-hero-content">
+                <p class="plant-kicker">SPHS Plant Profile</p>
+                <h1 id="plant-name">Loading plant...</h1>
+                <p class="plant-subtitle" id="plant-description">Preparing the profile details for this plant.</p>
+                <div class="plant-hero-actions">
+                    <a href="garden.html" class="btn">Back to Garden</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="plant-profile-section">
+            <div class="container">
+                <div class="plant-profile-grid" id="plant-profile">
+                    <article class="plant-profile-card plant-image-panel">
+                        <img id="plant-image" src="assets/Background.jpg" alt="Plant preview">
+                    </article>
+                    <article class="plant-profile-card plant-summary-panel">
+                        <span class="plant-profile-tag" id="plant-type">Plant</span>
+                        <h2 id="plant-heading">Profile Overview</h2>
+                        <p class="plant-latin" id="plant-latin"><em>Scientific name loading...</em></p>
+                        <p id="plant-highlight">This page will display plant facts, habitat notes, and care guidance.</p>
+                    </article>
+                    <article class="plant-profile-card">
+                        <h3>Habitat</h3>
+                        <p id="plant-habitat"></p>
+                    </article>
+                    <article class="plant-profile-card">
+                        <h3>Bloom Season</h3>
+                        <p id="plant-bloom-season"></p>
+                    </article>
+                    <article class="plant-profile-card">
+                        <h3>Wildlife Value</h3>
+                        <p id="plant-wildlife-value"></p>
+                    </article>
+                    <article class="plant-profile-card">
+                        <h3>Care Tips</h3>
+                        <p id="plant-care-tips"></p>
+                    </article>
+                </div>
+                <div class="profile-not-found hidden" id="profile-not-found">
+                    <h2>Plant profile not found</h2>
+                    <p>That plant link does not match anything in our current garden collection yet.</p>
+                    <a href="garden.html" class="btn">Return to the Garden</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p> SPHS Environmental Club</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/plants-data.js"></script>
+    <script src="js/plant-profile.js"></script>
+</body>
+</html>

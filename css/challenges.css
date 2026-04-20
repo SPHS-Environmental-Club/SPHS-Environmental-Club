@@ -1,0 +1,93 @@
+/* Styles for challenges page cards */
+.challenge-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+}
+
+.challenge-card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 1.25rem;
+    box-shadow: 0 6px 18px rgba(34, 49, 30, 0.06);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.challenge-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 26px rgba(34, 49, 30, 0.09);
+}
+
+.challenge-card h3 {
+    margin: 0 0 0.5rem 0;
+    color: #2c5e1a;
+    font-size: 1.2rem;
+}
+
+.challenge-card h4 {
+    margin: 0.75rem 0 0.35rem 0;
+    font-size: 1rem;
+    color: #37622a;
+}
+
+.challenge-card p {
+    color: #444;
+    line-height: 1.45;
+}
+
+.challenge-card ul {
+    margin: 0.5rem 0 0 1.15rem;
+}
+
+.card-footer {
+    margin-top: 1rem;
+    text-align: right;
+}
+
+.card-footer .btn {
+    padding: 0.5rem 0.9rem;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 480px) {
+    .challenge-card { padding: 1rem; }
+}
+
+/* overview */
+.challenges-overview {
+    padding: 4rem 0;
+    background-color: #fff;
+}
+
+.overview-content {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+
+.overview-image img {
+    max-width: 300px;
+    height: auto;
+    /* border-radius: 8px; */
+    display: block;
+    margin-left: 10rem;
+
+}
+
+@media (max-width: 768px) {
+    .overview-content.overview-panel { flex-direction: column-reverse; }
+}
+@media (max-width: 480px) {
+    /* On very narrow screens ensure the negative margins don't cause horizontal scroll */
+    .overview-panel,
+    .resources-panel { width: 100%; margin-left: 0; margin-right: 0; border-radius: 8px; }
+}
+

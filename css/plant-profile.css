@@ -1,0 +1,132 @@
+body {
+    background-position: center top;
+}
+
+.plant-hero {
+    position: relative;
+    padding: 5rem 0 4rem;
+    background:
+        linear-gradient(135deg, rgba(26, 58, 18, 0.82), rgba(74, 109, 46, 0.68)),
+        url("../assets/Background.jpg");
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+}
+
+.plant-hero-content {
+    max-width: 760px;
+}
+
+.plant-kicker {
+    margin-bottom: 0.75rem;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #dbeac7;
+}
+
+.plant-hero h1 {
+    margin-bottom: 1rem;
+    font-size: clamp(2.5rem, 5vw, 4.25rem);
+    line-height: 1.05;
+}
+
+.plant-subtitle {
+    max-width: 620px;
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.plant-hero-actions {
+    margin-top: 1.75rem;
+}
+
+.plant-profile-section {
+    padding: 4rem 0 5rem;
+}
+
+.plant-profile-grid {
+    display: grid;
+    grid-template-columns: minmax(280px, 1.15fr) minmax(280px, 1fr);
+    gap: 1.5rem;
+}
+
+.plant-profile-card {
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 20px;
+    padding: 1.5rem;
+    box-shadow: 0 18px 40px rgba(33, 49, 26, 0.12);
+    backdrop-filter: blur(6px);
+}
+
+.plant-image-panel {
+    padding: 0;
+    overflow: hidden;
+    min-height: 320px;
+}
+
+.plant-image-panel img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.plant-summary-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.plant-profile-tag {
+    display: inline-flex;
+    align-self: flex-start;
+    margin-bottom: 1rem;
+    padding: 0.35rem 0.8rem;
+    border-radius: 999px;
+    background: #edf5e7;
+    color: #2c5e1a;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.plant-summary-panel h2,
+.plant-profile-card h3 {
+    color: #234315;
+}
+
+.plant-latin {
+    margin: 0.75rem 0 1rem;
+    color: #607055;
+}
+
+.plant-profile-card p {
+    color: #44503d;
+}
+
+.profile-not-found {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 20px;
+    box-shadow: 0 18px 40px rgba(33, 49, 26, 0.12);
+}
+
+.hidden {
+    display: none;
+}
+
+@media (max-width: 800px) {
+    .plant-profile-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .plant-hero {
+        padding: 4rem 0 3.5rem;
+    }
+}
